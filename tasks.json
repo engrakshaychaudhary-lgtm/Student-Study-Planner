@@ -1,0 +1,20 @@
+[
+    {
+        "name": "test saving",
+        "done": false,
+        "due_date": "No due date",
+        "priority": "Medium"
+    },
+    {
+        "name": "math homework",
+        "done": false,
+        "due_date": "27-11-2026",
+        "priority": "Medium"
+    },
+    {
+        "name": "java practise",
+        "done": false,
+        "due_date": "30-11-2026",
+        "priority": "High"
+    }
+]
